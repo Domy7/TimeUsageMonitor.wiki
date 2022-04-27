@@ -1,5 +1,3 @@
-# Time Usage Monitor
----
 ## Zaduženja
 - Domagoj
 1. Skripta za pracenje koristenja aplikacije
