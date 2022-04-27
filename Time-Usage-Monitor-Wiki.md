@@ -47,3 +47,6 @@ self.processTime[currentApp] = self.processTime[currentApp]+int(time.time())-sel
 ## WBS i PERT
 ![](https://github.com/Domy7/TimeUsageMonitor/blob/main/_documentation/wbs.jpg)
 ![](https://github.com/Domy7/TimeUsageMonitor/blob/main/_documentation/PERT.png)
+
+## Prototip sučelja
+![image](https://github.com/Domy7/TimeUsageMonitor/blob/main/_documentation/timeusageGUI.png)
